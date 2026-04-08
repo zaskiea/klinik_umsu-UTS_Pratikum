@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klinik UMSU | Modern Healthcare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <div class="navbar__logo"> Klinik UMSU<span>+</span></div>
+            <ul class="navbar__links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#layanan">Services</a></li>
+                <li><a href="#registrasi">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__text">
+                    <span class="badge">Trusted Medical Partner</span>
+                    <h1>Solusi Sehat <br><span class="gradient-text">Untuk Keluarga.</span></h1>
+                    <p>Akses layanan kesehatan berkualitas dengan teknologi terbaru dan tenaga medis berpengalaman.</p>
+                    <div class="hero__actions">
+                        <a href="#registrasi" class="btn btn--primary">Daftar Sekarang</a>
+                        <a href="#layanan" class="btn btn--link">Lihat Layanan &rarr;</a>
+                    </div>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat-card">
+                        <h3 class="stat-angka" data-target="15000">0</h3>
+                        <p>Pasien Puas</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-angka" data-target="50">0</h3>
+                        <p>Dokter Ahli</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container about__container">
+                <div class="about__content">
+                    <span class="badge">Tentang Kami</span>
+                    <h2 class="about__title">Dedikasi Penuh Untuk <br><span class="gradient-text">Kesehatan Anda.</span></h2>
+                    <p class="about__desc">
+                        Berdiri sejak tahun 2023, Klinik UMSU+ telah menjadi mitra terpercaya bagi ribuan keluarga. Kami berkomitmen memberikan pelayanan medis yang prima, ramah, dan terjangkau dengan teknologi terbaru.
+                    </p>
+                    <div class="about__features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✔</span>
+                            <p>Layanan Unggul 24/7</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✔</span>
+                            <p>Dokter Spesialis Terbaik</p>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✔</span>
+                            <p>Fasilitas Modern & Nyaman</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__image-wrapper">
+                    <img src="klinik.jpg" alt="Interior Klinik" class="about__img">
+                    <div class="about__img-glass">
+                        <p>📍 Jalan Gedung Arca No. 53, Teladan Barat, Kecamatan Medan Kota, Kota Medan, Sumatera Utara</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="layanan" id="layanan">
+            <div class="container">
+                
+                <div class="section-title">
+                    <h2>Layanan Unggulan</h2>
+                    <p>Kami hadir dengan berbagai spesialisasi medis.</p>
+                </div>
+
+                <div class="tambah-layanan">
+                    <input type="text" id="input-layanan" placeholder="Tambah layanan baru">
+                    <button id="btn-tambah">Tambah</button>
+                </div>
+
+                <div class="layanan__grid" id="layanan-list"></div>
+
+            </div>
+        </section>
+
+        <section class="registrasi" id="registrasi">
+            <div class="container">
+                <div class="glass-form">
+                    <h2>Registrasi Pasien</h2>
+                    <form id="form-klinik" class="form">
+                        <div class="form__grid">
+                            <div class="form__group">
+                                <label>Nama Lengkap</label>
+                                <input type="text" id="nama" placeholder="Budi Santoso" required>
+                                <small id="error-nama" class="error-text"></small>
+                            </div>
+                            <div class="form__group">
+                                <label>Email</label>
+                                <input type="email" id="email" placeholder="budi@gmail.com" required>
+                                <small id="error-email" class="error-text"></small>
+                            </div>
+                            <div class="form__group">
+                                <label>Umur</label>
+                                <input type="number" id="umur" placeholder="20" required>
+                                <small id="error-umur" class="error-text"></small>
+                            </div>
+                            <div class="form__group">
+                                <label>Poli Tujuan</label>
+                                <select id="poli">
+                                    <option value="">-- Pilih Poli --</option>
+                                    <option value="Umum">Poli Umum</option>
+                                    <option value="Gigi">Poli Gigi</option>
+                                    <option value="Anak">Poli Anak</option>
+                                </select>
+                                <small id="error-poli" class="error-text"></small>
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label>Jenis Kelamin</label>
+                            <div class="radio-wrap">
+                                <label><input type="radio" name="jk" value="Laki-laki"> Laki-laki</label>
+                                <label><input type="radio" name="jk" value="Perempuan"> Perempuan</label>
+                            </div>
+                            <small id="error-jk" class="error-text"></small>
+                        </div>
+                        <button type="submit" class="btn btn--submit">Kirim Data Pasien</button>
+                        <div id="form-feedback" class="feedback hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__inner">
+                <span class="footer__brand">Klinik UMSU<span>+</span></span>
+
+                <p class="footer__copy">
+                    &copy; 2026 Klinik UMSU. Layanan kesehatan terpercaya untuk keluarga Anda.
+                </p>
+
+                <div class="footer__links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#layanan">Services</a>
+                    <a href="#registrasi">Register</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
